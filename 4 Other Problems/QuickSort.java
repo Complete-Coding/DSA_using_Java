@@ -26,7 +26,7 @@ class QuickSort implements SortingAlgo {
     if (low < high) {
       int partitionIndex = partition(nums, low,
           high);
-      quickSort(nums, 0, partitionIndex - 1);
+      quickSort(nums, low, partitionIndex - 1);
       quickSort(nums, partitionIndex + 1, high);
     }
   }
